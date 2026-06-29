@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌿Image Gallery</h1>
+
+    <input type="text" id="search" placeholder="Search images...">
+</header>
+
+<div class="container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Categories</h2>
+
+        <button onclick="filter('all')">All</button>
+        <button onclick="filter('nature')">Nature</button>
+        <button onclick="filter('animals')">Animals</button>
+        <button onclick="filter('cars')">Cars</button>
+        <button onclick="filter('sports')">Sports</button>
+        <button onclick="filter('tech')">Technology</button>
+        <button onclick="filter('travel')">Travel</button>
+        <button onclick="filter('food')">Food</button>
+        <button onclick="filter('flowers')">Flowers</button>
+    </aside>
+
+    <!-- MAIN GALLERY -->
+    <main class="gallery">
+
+        <!-- NATURE -->
+        
+        <img src="image.png" data-category="nature">
+        <img src="image2.png" data-category="nature">
+        
+
+        <!-- ANIMALS -->
+        <img src="image3.png" data-category="animals">
+        <img src="image4.png" data-category="animals">
+        <img src="image5.png" data-category="animals">
+      
+
+        <!-- CARS -->
+        <img src="OIP (1).jpg" data-category="cars">
+        <img src="OIP (2).jpg" data-category="cars">
+        <img src="OIP.jpg" data-category="cars">
+      
+
+        <!-- SPORTS -->
+        <img src="OIP (3).jpg" data-category="sports">
+        <img src="OIP (4).jpg" data-category="sports">
+        <img src="OIP (5).jpg" data-category="sports">
+        
+
+        <!-- TECH -->
+        <img src="OIP (6).jpg" data-category="tech">
+        <img src="OIP (7).jpg" data-category="tech">
+        <img src="OIP (8).jpg" data-category="tech">
+        
+
+        <!-- TRAVEL -->
+        <img src="OIP (9).jpg" data-category="travel">
+        <img src="OIP (10).jpg" data-category="travel">
+        <img src="OIP (11).jpg" data-category="travel">
+        
+
+        <!-- FOOD -->
+        <img src="OIP (12).jpg" data-category="food">
+        <img src="OIP (13).jpg" data-category="food">
+        <img src="OIP (14).jpg" data-category="food">
+        
+        
+        
+       
+
+        <!-- FLOWERS -->
+        <img src="OIP (15).jpg" data-category="flowers">
+        <img src="OIP (16).jpg" data-category="flowers">
+        <img src="OIP (17).jpg" data-category="flowers">
+       
+        
+
+    </main>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img">
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
